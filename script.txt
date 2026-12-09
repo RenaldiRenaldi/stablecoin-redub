@@ -1,0 +1,44 @@
+WHAT IS A STABLECOIN? — Redub script for TSK-E9NZY0J5
+Original scene: 3 Idiots (2009), 'What is a machine?' classroom scene — https://youtu.be/-MlkASchodc
+Redub: same footage, cuts and timing (188.25s). Only the audio is replaced.
+Voices: generic text-to-speech (Piper en_US-norman-medium = Professor, en_US-bryce-medium = Rancho).
+NOT the actors' real voices — no voice cloning was used.
+
+[  0.00 -   2.50] PROFESSOR: What is a stablecoin?
+[  7.60 -   9.70] PROFESSOR: Why are you smiling?
+[ 11.00 -  14.00] RANCHO: Sir, I always wanted to study here.
+[ 14.60 -  19.50] RANCHO: And today, sir, I finally got my chance.
+[ 19.50 -  21.50] PROFESSOR: Define a stablecoin.
+[ 21.50 -  26.00] RANCHO: Sir, a stablecoin is money that never changes value.
+[ 26.60 -  27.90] PROFESSOR: Will you please elaborate?
+[ 32.30 -  36.90] RANCHO: Sir, a coin that stays at one dollar, that is a stablecoin.
+[ 38.70 -  42.50] RANCHO: You order food, pay in seconds. Stablecoin, sir.
+[ 43.40 -  46.30] RANCHO: Send money far away, no bank. Stablecoin, sir.
+[ 46.80 -  49.70] RANCHO: Salary same, day or night. Stablecoin, sir.
+[ 50.50 -  52.20] RANCHO: Sir, all of these, all stablecoins.
+[ 57.50 -  62.50] PROFESSOR: You will write this in the exam? This is a stablecoin. Up, down.
+[ 63.60 -  70.40] RANCHO: I just gave it to you, sir. A stablecoin is a digital token pegged to a fiat currency, maintained by reserve assets and algorithmic supply control.
+[ 71.80 -  78.80] RANCHO: The peg is enforced through over-collateralisation, redemption at par value, and automated market operations.
+[ 80.00 -  81.70] RANCHO: And so on, sir.
+[ 86.60 -  93.60] RANCHO: Such tokens are issued against reserves held in regulated custodians, audited monthly, and redeemable on demand.
+[ 96.40 -  98.30] PROFESSOR: Enough!
+[ 98.30 - 107.10] RANCHO: With supply expanded or contracted by smart contract, through minting and burning, to hold the price at exactly one dollar.
+[107.10 - 113.80] RANCHO: And if the peg breaks, arbitrageurs restore it, as the white paper says, sir.
+[114.10 - 118.20] RANCHO: Sir, that is the book's definition. Open the book, it says the same.
+[118.20 - 123.30] PROFESSOR: In simple language. Out!
+[124.20 - 128.30] RANCHO: Yes, sir.
+[137.30 - 146.30] PROFESSOR: Come back here. Tell me, where did you learn all this?
+[155.00 - 168.20] RANCHO: Sir, from the book. I read the whole book last night. Every page, every line. I can recite it backwards if you want, sir.
+[168.20 - 172.80] PROFESSOR: What do you want from me?
+[172.80 - 174.60] RANCHO: The book, sir. Books.
+[180.00 - 186.00] RANCHO: Sir, you tried too, but you don't like simple answers.
+
+BEAT MAP (mirrors the original scene):
+1. Professor asks 'What is a stablecoin?' / 'Why are you smiling?'
+2. Rancho gives the over-literal textbook definition of a stablecoin.
+3. Professor: 'Will you please elaborate?'
+4. Rancho's simple definition + everyday examples (food order, sending money, salary).
+5. Professor mocks it: 'You will write this in the exam? Up, down.'
+6. Rancho recites the full book definition, word for word.
+7. Professor: 'In simple language. Out!'
+8. Rancho returns: 'The book, sir. Books.' + closing line.
